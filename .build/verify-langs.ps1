@@ -912,11 +912,13 @@ Start-Check 'The word "remote" appears nowhere, in any language or source'
 # MarketingPro's instruction (2026-11-28): the word must not exist on the site.
 # The headquarters is in the centre of Durres and Riccione is a representative
 # office, so no page may describe the agency as remote, remote-first, working
-# remotely, "da remoto" or "de forma remota". The generators' content sources are
-# scanned too, because a regenerated page would bring the word back.
+# remotely, "da remoto", "de forma remota" or, in Albanian, "nga distanca" /
+# "ne distance". The generators' content sources are scanned too, because a
+# regenerated page would bring the word back.
+$remotRx = '(?i).{0,40}(remot|nga distanca|n[eë] distanc[eë]).{0,40}'
 $remotHits = 0
 foreach ($p in $docs.Values) {
-  foreach ($m in [regex]::Matches($p.Html, '(?i).{0,40}remot.{0,40}')) {
+  foreach ($m in [regex]::Matches($p.Html, $remotRx)) {
     $remotHits++
     Add-Failure "$($p.Rel): ""$($m.Value.Trim())"""
   }
@@ -925,7 +927,7 @@ $srcDirs = @('answer-content', 'city-content') | ForEach-Object { Join-Path $PSS
 $srcFiles = @(Get-ChildItem -Path $srcDirs -File -ErrorAction SilentlyContinue) +
             @(Get-ChildItem -Path (Join-Path $PSScriptRoot '*') -File -Include '*.py', '*.md' -ErrorAction SilentlyContinue)
 foreach ($f in $srcFiles) {
-  foreach ($m in [regex]::Matches((Read-Utf8Safe $f.FullName), '(?i).{0,40}remot.{0,40}')) {
+  foreach ($m in [regex]::Matches((Read-Utf8Safe $f.FullName), $remotRx)) {
     $remotHits++
     Add-Failure ".build/$($f.Name): ""$($m.Value.Trim())"""
   }
