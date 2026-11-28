@@ -908,6 +908,31 @@ if (-not $inKey.Success) {
 }
 
 # -----------------------------------------------------------------------------
+Start-Check 'The word "remote" appears nowhere, in any language or source'
+# MarketingPro's instruction (2026-11-28): the word must not exist on the site.
+# The headquarters is in the centre of Durres and Riccione is a representative
+# office, so no page may describe the agency as remote, remote-first, working
+# remotely, "da remoto" or "de forma remota". The generators' content sources are
+# scanned too, because a regenerated page would bring the word back.
+$remotHits = 0
+foreach ($p in $docs.Values) {
+  foreach ($m in [regex]::Matches($p.Html, '(?i).{0,40}remot.{0,40}')) {
+    $remotHits++
+    Add-Failure "$($p.Rel): ""$($m.Value.Trim())"""
+  }
+}
+$srcDirs = @('answer-content', 'city-content') | ForEach-Object { Join-Path $PSScriptRoot $_ }
+$srcFiles = @(Get-ChildItem -Path $srcDirs -File -ErrorAction SilentlyContinue) +
+            @(Get-ChildItem -Path (Join-Path $PSScriptRoot '*') -File -Include '*.py', '*.md' -ErrorAction SilentlyContinue)
+foreach ($f in $srcFiles) {
+  foreach ($m in [regex]::Matches((Read-Utf8Safe $f.FullName), '(?i).{0,40}remot.{0,40}')) {
+    $remotHits++
+    Add-Failure ".build/$($f.Name): ""$($m.Value.Trim())"""
+  }
+}
+if ($remotHits -eq 0) { Write-Ok "$($docs.Count) pages and $($srcFiles.Count) source files checked" }
+
+# -----------------------------------------------------------------------------
 Write-Host ''
 if ($failures.Count -eq 0) {
   Write-Host 'RESULT: ALL PASSES CLEAN' -ForegroundColor Green

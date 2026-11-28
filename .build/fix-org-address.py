@@ -16,7 +16,7 @@ WHAT THIS DELIBERATELY DOES NOT DO.
 
 It does not add a LocalBusiness or ProfessionalService node. Those are schema.org
 subtypes for a business customers travel to, and they carry the expectation of
-opening hours, a street address and a geo point. MarketingPro is remote-first,
+opening hours, a street address and a geo point. MarketingPro's headquarters is in the centre of Durrës,
 which the same contact page says just as plainly. Claiming a storefront to chase
 a local rich result would be asserting something the business has not said, and
 without a street address or opening hours it would not earn the rich result

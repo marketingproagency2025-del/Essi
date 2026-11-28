@@ -465,6 +465,11 @@ h1, h2, h3, h4 {
   transition: transform .6s var(--ease);
 }
 .client-card:hover .client-card__media img { transform: scale(1.05); }
+/* The agency's own square ads carry text to the edges: shown whole, never
+   cropped or zoomed, and aligned to the bottom of cards of unequal text. */
+.client-card__media--ad { flex: 0 0 auto; min-height: 0; aspect-ratio: 1 / 1; margin-top: auto; }
+.client-card__media--ad img { object-fit: contain; }
+.client-card:hover .client-card__media--ad img { transform: none; }
 
 /* ---------- Testimonials ---------- */
 .testimonials {

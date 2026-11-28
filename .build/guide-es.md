@@ -69,7 +69,7 @@ Unlike Albanian, Spanish has settled native terms for most of this. Use them:
 - lead generation → **generación de leads**
 
 Keep in English: `marketing`, `SEO`, `lead` / `leads`, `render`, `newsletter`, `Meta`,
-`Google`, `WhatsApp`, `Meta Ads`, `Google Ads`, `remote-first`. `marketing digital` is
+`Google`, `WhatsApp`, `Meta Ads`, `Google Ads`. `marketing digital` is
 the normal Spanish form and is what to use for "digital marketing".
 
 ## Mechanics

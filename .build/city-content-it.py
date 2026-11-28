@@ -21,7 +21,7 @@ HONESTY RULES APPLIED HERE, tighter than Milan's:
   - NOTHING about Swiss search results. .build/guide-it.md's query table is Italy-scoped and
     verified against Italian SERPs only. The Swiss posts argue market structure, never
     ranking behaviour.
-  - No prices, no invented figures, no claimed Swiss office. The remote-from-Durazzo position
+  - No prices, no invented figures, no claimed Swiss office. The Durazzo-headquarters position
     is stated plainly on all three, and now names Switzerland.
   - No "quasi tutti" as a claim about people: proofread-notes-it.md rejected that form.
 
@@ -88,7 +88,7 @@ ROMA = dict(COMMON,
             "Una cosa va tenuta ferma: il profilo deve dire dove sei, con che orari, e cosa succede se qualcuno scrive. Un profilo curato che non risponde ai messaggi diretti disperde esattamente le richieste che ha generato.",
         ]},
         {"h2": "Serve un'agenzia con sede a Roma?", "p": [
-            "Non per forza. Lavoriamo da remoto, con sede operativa a Durazzo e un team che scrive e chiama in italiano. Quello che conta è chi conosce il tuo mercato e chi risponde quando arriva una richiesta, non la distanza in chilometri.",
+            "Non per forza. Lavoriamo dalla nostra sede nel centro di Durazzo, con un team che scrive e chiama in italiano. Quello che conta è chi conosce il tuo mercato e chi risponde quando arriva una richiesta, non la distanza in chilometri.",
             "Detto questo, la conoscenza del quartiere non si improvvisa e non si trova in nessuno strumento. È la parte che sa il cliente e che l'agenzia deve farsi raccontare all'inizio, prima di scrivere una riga.",
             "Lavoriamo con aziende in Italia, in Svizzera, nel resto d'Europa e negli Stati Uniti, e ogni richiesta viene chiamata e qualificata prima di arrivare al cliente.",
         ]},
@@ -156,7 +156,7 @@ LUGANO = dict(COMMON,
             "Non significa esporre cifre alte. Significa che la comunicazione dovrebbe spiegare cosa è compreso e perché, invece di puntare sul confronto. La chiarezza convince più dello sconto.",
         ]},
         {"h2": "Serve un'agenzia con sede a Lugano?", "p": [
-            "Non per forza. Lavoriamo da remoto, con sede operativa a Durazzo e un team che scrive e chiama in italiano. Seguiamo aziende in Italia, in Svizzera, nel resto d'Europa e negli Stati Uniti, e ogni richiesta viene chiamata e qualificata prima di arrivare al cliente.",
+            "Non per forza. Lavoriamo dalla nostra sede nel centro di Durazzo, con un team che scrive e chiama in italiano. Seguiamo aziende in Italia, in Svizzera, nel resto d'Europa e negli Stati Uniti, e ogni richiesta viene chiamata e qualificata prima di arrivare al cliente.",
             "Quello che non abbiamo è una presenza fisica in Svizzera, e non serve far finta del contrario. Conta chi conosce il tuo mercato e chi risponde quando arriva una richiesta.",
             "Se il tuo lavoro non si ferma alla città, vale la pena leggere anche la guida dedicata al cantone: fuori Lugano il quadro cambia parecchio.",
         ]},
@@ -174,7 +174,7 @@ LUGANO = dict(COMMON,
         {"q": "Serve un sito in più lingue a Lugano?",
          "a": "Dipende da chi sono i tuoi clienti. Se una parte lavora in tedesco o in inglese, conviene almeno che le pagine principali siano leggibili in quelle lingue. Prima di decidere, guarda da dove arrivano le richieste che ricevi già: è un dato che hai in casa e risponde meglio di qualsiasi regola generale."},
         {"q": "Lavorate con aziende svizzere pur non avendo una sede in Svizzera?",
-         "a": "Sì. Lavoriamo da remoto da Durazzo, in italiano, inglese, spagnolo e albanese, e seguiamo aziende in Italia, in Svizzera, nel resto d'Europa e negli Stati Uniti. Non abbiamo uffici in Svizzera e non ci presentiamo come agenzia locale: quello che offriamo è la gestione dei canali e la qualifica di ogni richiesta prima che arrivi a te."},
+         "a": "Sì. Lavoriamo dalla nostra sede nel centro di Durazzo, in italiano, inglese, spagnolo e albanese, e seguiamo aziende in Italia, in Svizzera, nel resto d'Europa e negli Stati Uniti. Non abbiamo uffici in Svizzera e non ci presentiamo come agenzia locale: quello che offriamo è la gestione dei canali e la qualifica di ogni richiesta prima che arrivi a te."},
     ],
     related=[
         {"slug": "blog-website", "label": "Il tuo sito web è il tuo venditore più instancabile"},
@@ -227,7 +227,7 @@ TICINO = dict(COMMON,
         {"h2": "Da dove partire, in ordine", "p": [
             "Messe in fila: scegliere l'economia del cantone a cui parli, riscrivere i testi principali perché siano riconoscibili da chi legge dalla Svizzera, decidere l'area geografica sui dati dei clienti reali invece che sul confine, e solo dopo ragionare su quanto spendere in pubblicità.",
             "Chi lavora soprattutto in città trova nella guida dedicata a Lugano un quadro più preciso: il mercato cittadino ha regole sue, e non sono quelle del resto del cantone.",
-            "Noi lavoriamo da remoto, con sede operativa a Durazzo, e seguiamo aziende in Italia, in Svizzera, nel resto d'Europa e negli Stati Uniti. Non abbiamo uffici in Svizzera. Ogni richiesta viene chiamata e qualificata prima di arrivare al cliente.",
+            "Noi lavoriamo dalla nostra sede nel centro di Durazzo e seguiamo aziende in Italia, in Svizzera, nel resto d'Europa e negli Stati Uniti. Non abbiamo uffici in Svizzera. Ogni richiesta viene chiamata e qualificata prima di arrivare al cliente.",
         ]},
     ],
     summary=[

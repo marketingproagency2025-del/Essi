@@ -76,7 +76,7 @@ The corpus keeps `marketing`, `Blog`, `Shop`, `cookie-t`, `COD` in English and i
 them. Extend that rather than inventing calques. Keep in English:
 
 `marketing`, `SEO`, `social media`, `lead` / `leads`, `funnel`, `render`, `newsletter`,
-`brand`, `Meta`, `Google`, `WhatsApp`, `online`, `remote-first`.
+`brand`, `Meta`, `Google`, `WhatsApp`, `online`.
 
 Write `marketing dixhital` for "digital marketing". Do **not** invent
 `optimizim për motorët e kërkimit` for SEO.
