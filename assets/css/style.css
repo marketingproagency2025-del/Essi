@@ -470,6 +470,25 @@ h1, h2, h3, h4 {
 .client-card__media--ad { flex: 0 0 auto; min-height: 0; aspect-ratio: 1 / 1; margin-top: auto; }
 .client-card__media--ad img { object-fit: contain; }
 .client-card:hover .client-card__media--ad img { transform: none; }
+/* Each ad is a link to the contact page, so its drawn button works; the button
+   (same place in every language: 5% in, 90.67% down) lights up on hover and focus. */
+a.client-card__media--ad { display: block; position: relative; }
+a.client-card__media--ad:focus-visible { outline-offset: -4px; }
+.client-card__cta {
+  position: absolute;
+  left: 5.04%;
+  top: 90.67%;
+  width: 32.9%;
+  height: 5.25%;
+  pointer-events: none;
+  transition: background-color .2s var(--ease), box-shadow .2s var(--ease);
+}
+.client-card__cta--wide { width: 37.92%; }
+a.client-card__media--ad:hover .client-card__cta,
+a.client-card__media--ad:focus-visible .client-card__cta {
+  background: rgba(255, 255, 255, .2);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .35);
+}
 
 /* ---------- Testimonials ---------- */
 .testimonials {
