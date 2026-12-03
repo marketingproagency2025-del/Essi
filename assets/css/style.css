@@ -680,7 +680,6 @@ a.client-card__media--ad:focus-visible .client-card__cta {
 .faq__item[open] summary::after { content: "\2212"; }
 .faq__item p { padding: 0 0 1.15rem; margin: 0; color: var(--muted); }
 
-
 /* ---------- About page ---------- */
 .about-main { padding-top: var(--header-h); }
 .about-author {

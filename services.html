@@ -49,8 +49,7 @@
        preloads even same-origin, or the file is fetched twice. -->
   <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
 
-  <link rel="stylesheet" href="assets/css/style.css?v=24" />
-  <link rel="stylesheet" href="assets/css/pricing.css?v=1" />
+  <link rel="stylesheet" href="assets/css/style.css?v=23" />
   <noscript>
     <style>
       /* main.js adds .in-view to lift .reveal. Without it the page would be blank. */
@@ -672,90 +671,6 @@
       </div>
     </section>
 
-    <!-- Pricing -->
-    <section class="section pricing" id="pricing" aria-label="Pricing">
-      <div class="container">
-        <header class="section__head reveal" data-reveal>
-          <h2 class="section__title section__title--center">Pricing</h2>
-        </header>
-        <div class="price-stage reveal" data-reveal data-price-stage data-money="€{n}" data-sep="," data-hi="Hi MarketingPro, I would like a quote for: {x}.">
-          <article class="price-panel price-panel--web" data-cost="2000">
-            <button class="price-panel__head" type="button" aria-expanded="false" aria-controls="price-web">
-              <span class="price-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5h18v13H3zM3 9.5h18M6 7.5h.01M8.5 7.5h.01"/></svg></span>
-              <span class="price-panel__tab"><b>Websites</b><span>from €2,000</span></span>
-            </button>
-            <svg class="price-panel__art" viewBox="0 0 260 200" aria-hidden="true"><rect x="4" y="10" width="252" height="176" rx="14" fill="#fff"/><path d="M4 24a14 14 0 0 1 14-14h224a14 14 0 0 1 14 14v14H4z" fill="#33363b"/><circle cx="22" cy="24" r="5" fill="#86d1f2"/><circle cx="38" cy="24" r="5" fill="#8cc540"/><circle cx="54" cy="24" r="5" fill="#b9e6f9"/><rect class="art-draw" x="22" y="56" width="118" height="14" rx="7" fill="#1d1e20"/><rect class="art-draw art-d2" x="22" y="80" width="90" height="9" rx="4.500" fill="#c9d1d9"/><rect class="art-draw art-d3" x="22" y="96" width="104" height="9" rx="4.500" fill="#c9d1d9"/><rect class="art-pop art-d4" x="22" y="120" width="72" height="24" rx="12" fill="#8cc540"/><rect class="art-grow art-d2" x="156" y="54" width="82" height="92" rx="10" fill="#86d1f2"/><rect class="art-draw art-d5" x="22" y="160" width="216" height="9" rx="4.500" fill="#e7eaee"/></svg>
-            <div class="price-panel__body" id="price-web">
-              <h3 class="price-panel__name">Websites</h3>
-              <p class="price-panel__price"><span>from</span> <b>€2,000</b></p>
-              <p class="price-panel__text">Pages, languages and features such as a shop or bookings decide how far above that a project goes.</p>
-              <p class="price-panel__go"><a class="price-panel__ask" href="https://wa.me/355696085288?text=Hi%20MarketingPro%2C%20I%20would%20like%20a%20quote%20for%3A%20Websites." target="_blank" rel="noopener noreferrer">Ask for a quote</a><a class="price-panel__more" href="/services-website">Website creation</a></p>
-            </div>
-          </article>
-          <article class="price-panel price-panel--social" data-cost="400">
-            <button class="price-panel__head" type="button" aria-expanded="false" aria-controls="price-social">
-              <span class="price-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><path d="M16.6 7.4h.01"/></svg></span>
-              <span class="price-panel__tab"><b>Instagram</b><span>from €400 a month</span></span>
-            </button>
-            <svg class="price-panel__art" viewBox="0 0 260 200" aria-hidden="true"><rect x="52" y="4" width="156" height="192" rx="22" fill="#fff"/><rect class="art-pop art-d1" x="70" y="46" width="36" height="36" rx="8" fill="#8cc540"/><rect class="art-pop art-d2" x="112" y="46" width="36" height="36" rx="8" fill="#1d1e20"/><rect class="art-pop art-d3" x="154" y="46" width="36" height="36" rx="8" fill="#86d1f2"/><rect class="art-pop art-d4" x="70" y="88" width="36" height="36" rx="8" fill="#b9e6f9"/><rect class="art-pop art-d5" x="112" y="88" width="36" height="36" rx="8" fill="#77b02f"/><rect class="art-pop art-d6" x="154" y="88" width="36" height="36" rx="8" fill="#e7eaee"/><rect class="art-pop art-d1" x="70" y="130" width="36" height="36" rx="8" fill="#1d1e20"/><rect class="art-pop art-d2" x="112" y="130" width="36" height="36" rx="8" fill="#86d1f2"/><rect class="art-pop art-d3" x="154" y="130" width="36" height="36" rx="8" fill="#8cc540"/><circle cx="82" cy="28" r="10" fill="#8cc540"/><rect class="art-draw" x="100" y="23" width="70" height="10" rx="5" fill="#e7eaee"/><path class="art-pop art-d6" d="M208 172c-22-14-34-27-34-42a18 18 0 0 1 34-9 18 18 0 0 1 34 9c0 15-12 28-34 42z" fill="#16210a"/></svg>
-            <div class="price-panel__body" id="price-social">
-              <h3 class="price-panel__name">Instagram</h3>
-              <p class="price-panel__price"><span>from</span> <b>€400</b> <span data-unit>a month</span></p>
-              <p class="price-panel__text">How much content we make, and whether we answer the inbox too, moves it.</p>
-              <p class="price-panel__go"><a class="price-panel__ask" href="https://wa.me/355696085288?text=Hi%20MarketingPro%2C%20I%20would%20like%20a%20quote%20for%3A%20Instagram." target="_blank" rel="noopener noreferrer">Ask for a quote</a><a class="price-panel__more" href="/services-social-media">Social media management</a></p>
-            </div>
-          </article>
-          <article class="price-panel price-panel--ads" data-cost="400">
-            <button class="price-panel__head" type="button" aria-expanded="false" aria-controls="price-ads">
-              <span class="price-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V11M10 19V5M16 19v-6M21 19H3"/></svg></span>
-              <span class="price-panel__tab"><b>Ads</b><span>from €400 a month</span></span>
-            </button>
-            <svg class="price-panel__art" viewBox="0 0 260 200" aria-hidden="true"><rect x="4" y="18" width="252" height="168" rx="18" fill="#fff"/><rect class="art-grow art-d1" x="28" y="126" width="22" height="34" rx="6" fill="#b9e6f9"/><rect class="art-grow art-d2" x="64" y="108" width="22" height="52" rx="6" fill="#b9e6f9"/><rect class="art-grow art-d3" x="100" y="114" width="22" height="46" rx="6" fill="#86d1f2"/><rect class="art-grow art-d4" x="136" y="82" width="22" height="78" rx="6" fill="#86d1f2"/><rect class="art-grow art-d5" x="172" y="64" width="22" height="96" rx="6" fill="#8cc540"/><rect class="art-grow art-d6" x="208" y="38" width="22" height="122" rx="6" fill="#8cc540"/><path class="art-draw art-d4" d="M30 112 L76 92 L112 100 L150 66 L186 50 L228 24" fill="none" stroke="#0c2733" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle class="art-pop art-d6" cx="228" cy="24" r="11" fill="#0c2733"/></svg>
-            <div class="price-panel__body" id="price-ads">
-              <h3 class="price-panel__name">Ads</h3>
-              <p class="price-panel__price"><span>from</span> <b>€400</b> <span data-unit>a month</span></p>
-              <p class="price-panel__text">The right setup depends on your goal, your market and your budget.</p>
-              <p class="price-panel__go"><a class="price-panel__ask" href="https://wa.me/355696085288?text=Hi%20MarketingPro%2C%20I%20would%20like%20a%20quote%20for%3A%20Ads." target="_blank" rel="noopener noreferrer">Ask for a quote</a><a class="price-panel__more" href="/services-advertising">Advertising campaigns</a></p>
-            </div>
-          </article>
-          <article class="price-panel price-panel--cat" data-cost="50" data-count="{n} pages" data-times="for {n} pages">
-            <button class="price-panel__head" type="button" aria-expanded="false" aria-controls="price-cat">
-              <span class="price-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.500 5-2 8-1.500V5c-3-.5-6 0-8 1.500zM12 6.5v13"/></svg></span>
-              <span class="price-panel__tab"><b>Catalogues</b><span>€50 a page</span></span>
-            </button>
-            <svg class="price-panel__art" viewBox="0 0 260 200" aria-hidden="true"><g transform="rotate(-7 130 110)"><path d="M130 34C104 18 66 16 28 22v134c38-6 76-4 102 12z" fill="#fff"/><path d="M130 34c26-16 64-18 102-12v134c-38-6-76-4-102 12z" fill="#f6f8fa"/><path d="M130 34v134" stroke="#c9d1d9" stroke-width="3"/><rect class="art-grow" x="44" y="46" width="68" height="54" rx="8" fill="#8cc540"/><rect class="art-draw art-d2" x="44" y="110" width="68" height="8" rx="4" fill="#c9d1d9"/><rect class="art-draw art-d3" x="44" y="124" width="48" height="8" rx="4" fill="#c9d1d9"/><rect class="art-grow art-d3" x="150" y="46" width="30" height="40" rx="7" fill="#86d1f2"/><rect class="art-grow art-d4" x="188" y="46" width="30" height="40" rx="7" fill="#1d1e20"/><rect class="art-grow art-d5" x="150" y="94" width="30" height="40" rx="7" fill="#b9e6f9"/><rect class="art-grow art-d6" x="188" y="94" width="30" height="40" rx="7" fill="#77b02f"/></g></svg>
-            <div class="price-panel__body" id="price-cat">
-              <h3 class="price-panel__name">Catalogues</h3>
-              <p class="price-panel__price"><b>€50</b> <span data-unit>a page</span></p>
-              <div class="price-panel__slide">
-                <label for="price-cat-n"><span>Pages</span><output for="price-cat-n">24 pages</output></label>
-                <input id="price-cat-n" type="range" min="4" max="120" step="2" value="24" />
-              </div>
-              <p class="price-panel__text">The page count sets the price, and copy and photography that already exist save time.</p>
-              <p class="price-panel__go"><a class="price-panel__ask" href="https://wa.me/355696085288?text=Hi%20MarketingPro%2C%20I%20would%20like%20a%20quote%20for%3A%20Catalogues." target="_blank" rel="noopener noreferrer">Ask for a quote</a><a class="price-panel__more" href="/services-catalogues">Catalogues</a></p>
-            </div>
-          </article>
-          <article class="price-panel price-panel--call" data-cost="10" data-count="{n} hours" data-times="for {n} hours">
-            <button class="price-panel__head" type="button" aria-expanded="false" aria-controls="price-call">
-              <span class="price-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.500 4h3l1.500 4-2 1.500a11 11 0 0 0 5.500 5.500l1.500-2 4 1.500v3a1.500 1.500 0 0 1-1.500 1.500A15.500 15.500 0 0 1 5 5.500 1.500 1.500 0 0 1 6.500 4z"/></svg></span>
-              <span class="price-panel__tab"><b>Call centre</b><span>€10 an hour</span></span>
-            </button>
-            <svg class="price-panel__art" viewBox="0 0 260 200" aria-hidden="true"><circle cx="130" cy="100" r="92" fill="#1c425f"/><circle cx="130" cy="100" r="64" fill="#255476"/><rect class="art-wave art-d1" x="60" y="83" width="10" height="34" rx="5" fill="#86d1f2"/><rect class="art-wave art-d2" x="80" y="69" width="10" height="62" rx="5" fill="#86d1f2"/><rect class="art-wave art-d3" x="100" y="52" width="10" height="96" rx="5" fill="#8cc540"/><rect class="art-wave art-d4" x="120" y="75" width="10" height="50" rx="5" fill="#b9e6f9"/><rect class="art-wave art-d5" x="140" y="44" width="10" height="112" rx="5" fill="#8cc540"/><rect class="art-wave art-d6" x="160" y="65" width="10" height="70" rx="5" fill="#86d1f2"/><rect class="art-wave art-d1" x="180" y="80" width="10" height="40" rx="5" fill="#b9e6f9"/><rect class="art-wave art-d2" x="200" y="88" width="10" height="24" rx="5" fill="#86d1f2"/></svg>
-            <div class="price-panel__body" id="price-call">
-              <h3 class="price-panel__name">Call centre</h3>
-              <p class="price-panel__price"><b>€10</b> <span data-unit>an hour</span></p>
-              <div class="price-panel__slide">
-                <label for="price-call-n"><span>Hours</span><output for="price-call-n">40 hours</output></label>
-                <input id="price-call-n" type="range" min="10" max="200" step="10" value="40" />
-              </div>
-              <p class="price-panel__text">We call your leads and qualify them before they reach your team.</p>
-              <p class="price-panel__go"><a class="price-panel__ask" href="https://wa.me/355696085288?text=Hi%20MarketingPro%2C%20I%20would%20like%20a%20quote%20for%3A%20Call%20centre." target="_blank" rel="noopener noreferrer">Ask for a quote</a><a class="price-panel__more" href="/services-lead-generation">Lead generation</a></p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- FAQ -->
     <section class="section faq" aria-label="Frequently asked questions">
       <div class="container">
@@ -859,6 +774,5 @@
   </footer>
 
   <script src="assets/js/main.js?v=20" defer></script>
-  <script src="assets/js/pricing.js?v=1" defer></script>
 </body>
 </html>
