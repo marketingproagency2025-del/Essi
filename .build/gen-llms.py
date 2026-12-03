@@ -149,7 +149,7 @@ out.append('- Founded: 2024')
 out.append('- Contact: commerciale@marketingpro-agency.com · +355 69 608 5288 (also WhatsApp) · +355 69 470 2405')
 out.append('- Languages spoken by the team: '
            + ', '.join(LANG_NAME[c] for c in ('en', 'it', 'es', 'sq')))
-out.append('- Pricing: websites from 2,000 euro, Instagram from 400 euro, ads from 400 euro, catalogues 50 euro a page, '
+out.append('- Pricing: websites from 2,000 euro, Instagram from 400 euro a month, ads from 400 euro a month, catalogues 50 euro a page, '
            'call centre 10 euro an hour. Everything else is quoted per project; we reply within one business day.')
 # Stated because this file is what an assistant reads before answering "how do I
 # contact MarketingPro". Without it, an assistant asked how to apply for a job

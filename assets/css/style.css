@@ -680,17 +680,6 @@ a.client-card__media--ad:focus-visible .client-card__cta {
 .faq__item[open] summary::after { content: "\2212"; }
 .faq__item p { padding: 0 0 1.15rem; margin: 0; color: var(--muted); }
 
-/* ---------- Prices (services page) ---------- */
-.price-list { max-width: 760px; margin-inline: auto; display: grid; gap: .9rem; }
-.price-list__item {
-  border: 1px solid rgba(14, 52, 80, .14);
-  border-radius: var(--radius);
-  background: #fff;
-  padding: 1.1rem 1.2rem;
-}
-.price-list__item h3 { font-size: 1.15rem; font-weight: 700; margin: 0 0 .3rem; }
-.price-list__item p { margin: 0; color: var(--muted); }
-.price-list__item a { text-decoration: underline; text-underline-offset: 3px; color: inherit; }
 
 /* ---------- About page ---------- */
 .about-main { padding-top: var(--header-h); }
