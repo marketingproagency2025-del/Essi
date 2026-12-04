@@ -16,7 +16,7 @@ do). This file exists to pin what the pages alone cannot: target queries and ter
 ## Target queries per page (frozen 2026-08-15 after live-SERP checks)
 | Page | Primary | Secondaries |
 |---|---|---|
-| index | agenzia di marketing digitale | agenzia marketing Italia |
+| index | agenzia di marketing digitale | agenzia marketing Italia; SEO e lead generation (the owner's title, 2026-12-04, without the brand suffix to stay within 60 characters) |
 | services-social-media | gestione social media | agenzia social media, social media manager |
 | services-advertising | gestione campagne Meta e Google | sponsorizzate, campagne pubblicitarie |
 | services-website | realizzazione siti web | creazione siti web, web design |
