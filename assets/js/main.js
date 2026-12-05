@@ -465,12 +465,15 @@
   if (year) year.textContent = new Date().getFullYear();
 
   /* ---------- Gallery lightbox (portfolio) ---------- */
-  var gallery = document.querySelector("[data-gallery]");
+  // Every [data-gallery] on the page shares the one lightbox; a click makes the
+  // clicked gallery the current list, so next/prev stay inside it (the renders
+  // gallery joined the Rika one on the portfolio, 2026-12-05).
+  var galleries = Array.prototype.slice.call(document.querySelectorAll("[data-gallery]"));
   var lightbox = document.querySelector("[data-lightbox]");
-  if (gallery && lightbox) {
+  if (galleries.length && lightbox) {
     var lbImg = lightbox.querySelector("[data-lightbox-img]");
     var closeBtn = lightbox.querySelector("[data-lightbox-close]");
-    var items = Array.prototype.slice.call(gallery.querySelectorAll(".gallery__item"));
+    var items = [];
     var current = 0;
     var lastFocused = null;
 
@@ -501,8 +504,11 @@
       if (lastFocused && lastFocused.focus) lastFocused.focus();
     };
 
-    items.forEach(function (item, i) {
-      item.addEventListener("click", function () { open(i); });
+    galleries.forEach(function (g) {
+      var own = Array.prototype.slice.call(g.querySelectorAll(".gallery__item"));
+      own.forEach(function (item, i) {
+        item.addEventListener("click", function () { items = own; open(i); });
+      });
     });
     lightbox.querySelectorAll("[data-lightbox-close]").forEach(function (el) {
       el.addEventListener("click", close);
