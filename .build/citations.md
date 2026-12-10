@@ -47,9 +47,9 @@ Short description (fits most directory fields, 148 chars):
    listed here before are gone: biznes.al (account suspended), alb-biz.com (parked),
    shqiperia.com (a news portal, no directory), gjejbiznes.al (the domain no longer
    resolves) and yellowpages.al (502, nothing archived since 2023). What is left:
-   - Durrës chamber of commerce: its pages link every website with a followed link;
-     whether it lists a business without membership, and the street address it
-     needs, are still open (see _notes/round-2.md)
+   - Durrës chamber of commerce: listed since 2026-12-10 at
+     https://ccidr.al/item/marketingpro-agency/, with a followed link to the site.
+     Its address field is empty until the street address is settled.
 5. **LinkedIn company page** — if one exists, the website field is a real link.
 
 ## The rule
